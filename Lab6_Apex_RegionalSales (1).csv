@@ -1,0 +1,29 @@
+OrderID,OrderDate,CustomerID,CustomerName,Region,Category,ProductName,Quantity,UnitPrice,SaleAmount
+ORD-3001,2024-10-01,C001,Marcus Johnson,Northeast,Footwear,Running Shoes Pro X,5,89.99,449.95
+ORD-3002,2024-10-02,C002,Priya Sharma,West,Fitness,Yoga Mat Ultra Grip,8,29.99,239.92
+ORD-3003,2024-10-03,C003,David Kim,Southeast,Fitness,Resistance Band Set,12,19.99,239.88
+ORD-3004,2024-10-04,C004,Angela Torres,Midwest,Sports Equipment,Basketball,6,44.99,269.94
+ORD-3005,2024-10-05,C005,Brian Okafor,Northeast,Footwear,Waterproof Hiking Boot,4,124.99,499.96
+ORD-3006,2024-10-06,C006,Lisa Chen,West,Apparel,Fleece Hoodie,10,49.99,499.90
+ORD-3007,2024-10-07,C007,James Williams,Southeast,Accessories,Sports Water Bottle,20,14.99,299.80
+ORD-3008,2024-10-08,C008,Fatima Al-Hassan,Midwest,Fitness,Adjustable Dumbbells,5,149.99,749.95
+ORD-3009,2024-10-09,C009,Carlos Rivera,Northeast,Footwear,Women's Sneakers Lite,6,79.99,479.94
+ORD-3010,2024-10-10,C010,Natalie Brooks,West,Cycling,Cycling Helmet,7,54.99,384.93
+ORD-3011,2024-10-12,C011,Steven Park,Southeast,Apparel,Men's Polo Shirt,9,32.99,296.91
+ORD-3012,2024-10-13,C012,Michelle Davis,Midwest,Fitness,Foam Roller Therapy,8,24.99,199.92
+ORD-3013,2024-10-14,C001,Marcus Johnson,Northeast,Fitness,Resistance Band Set,10,19.99,199.90
+ORD-3014,2024-10-15,C013,Robert Nguyen,West,Fitness,Weightlifting Belt,6,69.99,419.94
+ORD-3015,2024-10-16,C014,Sandra White,Southeast,Aquatics,Swim Goggles Pro,11,22.99,252.89
+ORD-3016,2024-10-17,C015,Kevin Brown,Midwest,Sports Equipment,Tennis Racket Elite,4,89.99,359.96
+ORD-3017,2024-10-18,C016,Tanya Mitchell,Northeast,Apparel,Classic Denim Jacket,7,64.99,454.93
+ORD-3018,2024-10-19,C017,Ahmed Hassan,West,Aquatics,Swim Training Cap,15,9.99,149.85
+ORD-3019,2024-10-20,C018,Lauren Scott,Southeast,Footwear,Kids Running Shoes,5,54.99,274.95
+ORD-3020,2024-10-21,C019,Derek James,Midwest,Apparel,Compression Shorts,8,34.99,279.92
+ORD-3021,2024-10-22,C020,Olivia Turner,Northeast,Fitness,Gym Gloves Pair,12,17.99,215.88
+ORD-3022,2024-10-23,C002,Priya Sharma,West,Cycling,Bike Water Bottle Cage,14,8.99,125.86
+ORD-3023,2024-10-24,C021,Raymond Lee,Southeast,Fitness,Knee Support Brace,7,26.99,188.93
+ORD-3024,2024-10-25,C022,Jessica Hill,Midwest,Sports Equipment,Badminton Set,6,36.99,221.94
+ORD-3025,2024-10-26,C023,Thomas Young,Northeast,Fitness,Adjustable Dumbbells,4,149.99,599.96
+ORD-3026,2024-10-27,C024,Maria Garcia,West,Fitness,Yoga Mat Ultra Grip,9,29.99,269.91
+ORD-3027,2024-10-28,C025,Jonathan Reed,Southeast,Apparel,Fleece Hoodie,6,49.99,299.94
+ORD-3028,2024-10-29,C026,Stephanie Collins,Midwest,Footwear,Waterproof Hiking Boot,8,124.99,999.92
